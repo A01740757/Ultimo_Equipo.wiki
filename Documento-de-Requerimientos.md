@@ -64,28 +64,48 @@ Requerimientos no funcionales
 
 
 ID Req. | Requerimiento no funcional
-RN01001 | Seguridad de Datos Descripción: El sistema debe garantizar la seguridad de los datos del usuario. Características:Los datos del usuario deben estar cifrados y protegidos contra accesos no autorizados.Debe haber un sistema de autenticación seguro para garantizar que solo los usuarios autorizados tengan acceso a la información.
+
+RN01001 | Seguridad de Datos Descripción: 
+El sistema debe garantizar la seguridad de los datos del usuario. Características:Los datos del usuario deben estar cifrados y protegidos contra accesos no autorizados.
+
+Debe haber un sistema de autenticación seguro para garantizar que solo los usuarios autorizados tengan acceso a la información.
 
 02. Usabilidad
---
+
+
 ID Req. | Requerimiento no funcional
+
 RN02001 | UsabilidadDescripción: El sistema debe de contar con una UI/UXCaracterísticas:
+
 ●	La interfaz de usuario debe ser intuitiva y accesible para usuarios con diferentes niveles de experiencia, conectando
+
 ●	El promedio por funcionalidad tiene que tener de 10 click en todo el ciclo de la función.
 
+
 03. Cumplimiento de NOM y Estándares SAP
---
+
 ID Req. | Requerimiento no funcional
-RN03001 | Cumplimiento de NOM y estándares SAPDescripción: El sistema debe cumplir con las regulaciones y requisitos proporcionados por SAPCaracterísticas:El sistema debe seguir las directrices y regulaciones establecidas por SAP además de asegurar el cumplimiento con la Norma Oficial Mexicana dentro de todos los procesos.
+
+RN03001 | Cumplimiento de NOM y estándares SAPDescripción: 
+
+El sistema debe cumplir con las regulaciones y requisitos proporcionados por SAPCaracterísticas:El sistema debe seguir las directrices y regulaciones establecidas por SAP además de asegurar el cumplimiento con la Norma Oficial Mexicana dentro de todos los procesos.
+
 ●	NOM-151-SCFI-2016: Conservación de mensajes de datos y documentos digitales para garantizar la autenticidad y resguardo seguro de la información.
+
 ●	ISO/IEC 12207: Estándar internacional para la gestión del ciclo de vida del software, asegurando calidad en su desarrollo, mantenimiento y operación.
 
+
 04. Tecnologías SAP
---
+
 ID Req. | Requerimiento no funcional
-RN04001 | Tecnologías SAP Descripción: El sistema debe implementar tecnología SAPCaracterísticas:
+
+RN04001 | Tecnologías SAP Descripción: 
+
+El sistema debe implementar tecnología SAPCaracterísticas:
 ●  El sistema debe contar con al menos una implementación de un modulo de SAP(BTP)
+
 ●      El sistema debe implementar tecnología SAP en la base de datos.
+
 
 
 05. Rendimiento
