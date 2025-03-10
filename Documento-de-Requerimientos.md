@@ -1,5 +1,5 @@
-Requerimientos funcionales
-01. [Requerimientos para Dueño]
+**Requerimientos funcionales**
+**01. [Requerimientos para Dueño]**
 
 ID Req. | Requerimiento Funcional
 
@@ -15,7 +15,7 @@ RF01003 | (Visualización de órdenes) - Media
 
 El dueño tendrá acceso a una página que le permita acceder a las distintas órdenes tanto activas como inactivas
 
-02. [Requerimientos para Detallista y Proveedor]
+**02. [Requerimientos para Detallista y Proveedor]**
 
 
 ID Req. | Requerimiento Funcional
@@ -45,7 +45,7 @@ RF02006 | (Gestion de envios) - Media
 El detallista tendrá acceso a una página en donde se muestran los transportistas de los diferentes pedidos así como alertas de entregas.
 
 
-03. [Requerimientos para Administrador]
+**03. [Requerimientos para Administrador]**
 
 ID Req. | Requerimiento Funcional
 
@@ -58,9 +58,9 @@ RF03002 | (Modificación de Perfiles) - Media
 El administrador pueden modificar la información de los demás perfiles
 
 
-Requerimientos no funcionales
+**Requerimientos no funcionales**
 
-01. Seguridad de datos
+**01. Seguridad de datos**
 
 
 ID Req. | Requerimiento no funcional
@@ -70,7 +70,7 @@ El sistema debe garantizar la seguridad de los datos del usuario. Característic
 
 Debe haber un sistema de autenticación seguro para garantizar que solo los usuarios autorizados tengan acceso a la información.
 
-02. Usabilidad
+**02. Usabilidad**
 
 
 ID Req. | Requerimiento no funcional
@@ -82,7 +82,7 @@ RN02001 | UsabilidadDescripción: El sistema debe de contar con una UI/UXCaracte
 ●	El promedio por funcionalidad tiene que tener de 10 click en todo el ciclo de la función.
 
 
-03. Cumplimiento de NOM y Estándares SAP
+**03. Cumplimiento de NOM y Estándares SAP**
 
 ID Req. | Requerimiento no funcional
 
@@ -95,7 +95,7 @@ El sistema debe cumplir con las regulaciones y requisitos proporcionados por SAP
 ●	ISO/IEC 12207: Estándar internacional para la gestión del ciclo de vida del software, asegurando calidad en su desarrollo, mantenimiento y operación.
 
 
-04. Tecnologías SAP
+**04. Tecnologías SAP**
 
 ID Req. | Requerimiento no funcional
 
@@ -108,26 +108,50 @@ El sistema debe implementar tecnología SAPCaracterísticas:
 
 
 
-05. Rendimiento
---
+**05. Rendimiento**
+
 ID Req. | Requerimiento no funcional
-RN05001 | Rendimiento Descripción: El sistema debe garantizar un rendimiento óptimo en términos de velocidad y capacidad de respuesta.Características:
+
+RN05001 | Rendimiento Descripción: 
+
+El sistema debe garantizar un rendimiento óptimo en términos de velocidad y capacidad de respuesta.
+
+Características:
+
 ●    El sistema debe ser capaz de manejar cargas de trabajo típicas sin degradar el rendimiento.
+
 ●      El promedio de Transacciones por internet o uso de apis no deberá exceder los 5 segundos.
+
 ●  	Los tiempos de respuesta y latencia entre los usuarios debe ser mínimo.
 
-06. Identidad Visual
---
+**06. Identidad Visual**
+
 ID Req. | Requerimiento no funcional
-RN06001 | Identidad visual Descripción: El sistema debe utilizar la paleta de colores del Carnes Viba además de otros elementos como el logo, para la interfaz de usuarioCaracterísticas:
+
+RN06001 | Identidad visual Descripción: 
+
+El sistema debe utilizar la paleta de colores del Carnes Viba además de otros elementos como el logo, para la interfaz de usuario
+
+Características:
+
 ●      La interfaz debe estar diseñada en base a los elementos de la empresa, como sus colores, logos, símbolos, entre otros.
 
-07. Mantenimiento
---
+
+**07. Mantenimiento**
+
 ID Req. | Requerimiento no funcional
-RN07001 | Mantenimiento Descripción: El sistema debe contar con un manual de uso y en este tener datos del mantenimiento general del sistemaCaracterísticas:
+
+RN07001 | Mantenimiento Descripción: 
+El sistema debe contar con un manual de uso y en este tener datos del mantenimiento general del sistema
+
+Características:
+
 ●      Documento de manual de uso, que contenga información sobre el mantenimiento
+
 ●      El documento no deberá de exceder del rango de 5 a 100 páginas.
+
 ●  El documento tendrá que establecer instrucciones necesarias para cada uno de los 3 roles
+
 ●       Buscar que el sistema sea lo más amigable y sencillo de mantener posible
+
 
