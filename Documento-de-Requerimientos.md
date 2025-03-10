@@ -1,9 +1,14 @@
 Requerimientos funcionales
 01. [Requerimientos para Dueño]
+
 --
+
 ID Req. | Requerimiento Funcional
+
 RF01001 | (Dashboard informativo) - Alta El dashboard debe permitir al dueño del negocio observar sus indicadores de KPI y las ventas.
+
 RF01002 | (Eliminación de perfiles) - AltaPermite al dueño el poder gestionar las cuentas registradas con la capacidad de eliminarlas
+
 RF01003 | (Visualización de órdenes) - MediaEl dueño tendrá acceso a una página que le permita acceder a las distintas órdenes tanto activas como inactivas
 
 02. [Requerimientos para Detallista y Proveedor]
