@@ -1,25 +1,34 @@
 Requerimientos funcionales
 01. [Requerimientos para Dueño]
 
---
-
 ID Req. | Requerimiento Funcional
 
-RF01001 | (Dashboard informativo) - Alta El dashboard debe permitir al dueño del negocio observar sus indicadores de KPI y las ventas.
+RF01001 | (Dashboard informativo) - Alta
+ El dashboard debe permitir al dueño del negocio observar sus indicadores de KPI y las ventas.
 
-RF01002 | (Eliminación de perfiles) - AltaPermite al dueño el poder gestionar las cuentas registradas con la capacidad de eliminarlas
+RF01002 | (Eliminación de perfiles) - Alta
+Permite al dueño el poder gestionar las cuentas registradas con la capacidad de eliminarlas
 
-RF01003 | (Visualización de órdenes) - MediaEl dueño tendrá acceso a una página que le permita acceder a las distintas órdenes tanto activas como inactivas
+RF01003 | (Visualización de órdenes) - Media
+El dueño tendrá acceso a una página que le permita acceder a las distintas órdenes tanto activas como inactivas
 
 02. [Requerimientos para Detallista y Proveedor]
---
+
+
 ID Req. | Requerimiento Funcional
-RF02001 | (Registro de transacciones) - AltaEl sistema deberá permitir que tanto el detallista como el proveedor registren la información de las órdenes generadas. Los datos serán almacenados en una base de datos SAP HAN.
-RF02002 | (Notificación en tiempo real) - MediaEste sistema debe de enviar notificaciones en tiempo real a los usuarios para informar sobre nuevos eventos o predicciones con IA en relación al manejo del inventario
-RF02003 | (Filtros de órdenes) - AltaEl sistema debe permitir aplicar diferentes filtros a la pantalla de vista de órdenes.
-RF02004 | (Inicio de sesion) - AltaLos diferentes usuarios del sistema deben contar con un inicio de sesión que les permita acceder a sus diferentes áreas en la página.
-RF02005 | (Gestión de pedidos) - MediaEl detallista tendrá acceso a una página en donde se podrán crear pedidos y gestionarlos. Al igual, el proveedor podrá visualizar los pedidos asignados por parte del detallista.
-RF02006 | (Gestion de envios) - MediaEl detallista tendrá acceso a una página en donde se muestran los transportistas de los diferentes pedidos así como alertas de entregas.
+
+RF02001 | (Registro de transacciones) - Alta
+El sistema deberá permitir que tanto el detallista como el proveedor registren la información de las órdenes generadas. Los datos serán almacenados en una base de datos SAP HAN.
+RF02002 | (Notificación en tiempo real) - Media
+Este sistema debe de enviar notificaciones en tiempo real a los usuarios para informar sobre nuevos eventos o predicciones con IA en relación al manejo del inventario
+RF02003 | (Filtros de órdenes) - Alta
+El sistema debe permitir aplicar diferentes filtros a la pantalla de vista de órdenes.
+RF02004 | (Inicio de sesion) - Alta
+Los diferentes usuarios del sistema deben contar con un inicio de sesión que les permita acceder a sus diferentes áreas en la página.
+RF02005 | (Gestión de pedidos) - Media
+El detallista tendrá acceso a una página en donde se podrán crear pedidos y gestionarlos. Al igual, el proveedor podrá visualizar los pedidos asignados por parte del detallista.
+RF02006 | (Gestion de envios) - Media
+El detallista tendrá acceso a una página en donde se muestran los transportistas de los diferentes pedidos así como alertas de entregas.
 
 03. [Requerimientos para Administrador]
 --
