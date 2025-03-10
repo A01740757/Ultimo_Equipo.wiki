@@ -21,27 +21,48 @@ El dueño tendrá acceso a una página que le permita acceder a las distintas ó
 ID Req. | Requerimiento Funcional
 
 RF02001 | (Registro de transacciones) - Alta
+
 El sistema deberá permitir que tanto el detallista como el proveedor registren la información de las órdenes generadas. Los datos serán almacenados en una base de datos SAP HAN.
+
 RF02002 | (Notificación en tiempo real) - Media
+
 Este sistema debe de enviar notificaciones en tiempo real a los usuarios para informar sobre nuevos eventos o predicciones con IA en relación al manejo del inventario
+
 RF02003 | (Filtros de órdenes) - Alta
+
 El sistema debe permitir aplicar diferentes filtros a la pantalla de vista de órdenes.
+
 RF02004 | (Inicio de sesion) - Alta
+
 Los diferentes usuarios del sistema deben contar con un inicio de sesión que les permita acceder a sus diferentes áreas en la página.
+
 RF02005 | (Gestión de pedidos) - Media
+
 El detallista tendrá acceso a una página en donde se podrán crear pedidos y gestionarlos. Al igual, el proveedor podrá visualizar los pedidos asignados por parte del detallista.
+
 RF02006 | (Gestion de envios) - Media
+
 El detallista tendrá acceso a una página en donde se muestran los transportistas de los diferentes pedidos así como alertas de entregas.
 
+
 03. [Requerimientos para Administrador]
---
+
 ID Req. | Requerimiento Funcional
-RF03001 | (Creación perfil de usuario) - AltaEl administrador podrá dar de alta perfiles y otorgar un rol específico
-RF03002 | (Modificación de Perfiles) - MediaEl administrador pueden modificar la información de los demás perfiles
+
+RF03001 | (Creación perfil de usuario) - Alta
+
+El administrador podrá dar de alta perfiles y otorgar un rol específico
+
+RF03002 | (Modificación de Perfiles) - Media
+
+El administrador pueden modificar la información de los demás perfiles
+
 
 Requerimientos no funcionales
+
 01. Seguridad de datos
---
+
+
 ID Req. | Requerimiento no funcional
 RN01001 | Seguridad de Datos Descripción: El sistema debe garantizar la seguridad de los datos del usuario. Características:Los datos del usuario deben estar cifrados y protegidos contra accesos no autorizados.Debe haber un sistema de autenticación seguro para garantizar que solo los usuarios autorizados tengan acceso a la información.
 
